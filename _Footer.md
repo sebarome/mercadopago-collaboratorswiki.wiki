@@ -1,0 +1,1 @@
+![](https://latamnoticias.com/wp-content/uploads/2016/10/mercad4.jpg)
