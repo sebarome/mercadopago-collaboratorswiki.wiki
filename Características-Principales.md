@@ -23,6 +23,17 @@ Granularizar permisos de acuerdo a las tareas de los sellers
 
 
 
+**# Alcance de la funcionalidad**
+
+Reestructuramos la arquitectura de permisos y le dimos mayor granularidad para que los colaboradores puedan realizar acciones que antes no podían, por ejemplo: adelantar y retirar dinero.
+
+El lanzamiento de Locales (R1- Q1 2019) traerá una nueva modificación en esta arquitectura volviéndola aún más granular en R2 - Q1 2019. 
+
+
+Para Mercadolibre, conservamos la estructura de permisos, solo retiramos el permiso de compras que no estaba siendo controlado. 
+Nos enfocamos en renovar el diseño de la sección.
+
+
 
 
 
