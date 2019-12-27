@@ -39,6 +39,12 @@ Nos enfocamos en renovar el diseño de la sección.
 Ahora la herramienta es más segura: los colaboradores ingresan a la cuenta del seller con su propio e-mail y clave. 
 Esto implica que cada colaborador tiene su propia cuenta en Mercado Pago y Mercado Libre, y ésta se asocia exclusivamente a la cuenta madre con los permisos que el vendedor le haya otorgado.
 
+Las acciones de los colaboradores quedan registradas en el detalle de cada Actividad. 
+Con esta nueva información, los vendedores pueden hacer un seguimiento de las operaciones en su cuenta. Por ejemplo, saber cuándo y quién hizo un retiro de dinero, una devolución, un pago, etc. 
+
+En el caso particular de los cobros, cuentan con un detalle de aquellos realizados con Point, QR y por Televentas. 
+
+
 
 
 
