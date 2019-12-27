@@ -1,8 +1,8 @@
-### # Qué es Colaboradores?
+###  Qué es Colaboradores?
 
 Es una herramienta para que los vendedores gestionen el acceso de empleados a su cuenta de Mercado Pago o Mercado Libre de manera más eficiente y segura. 
 
-### # **Cuál es el Objetivo?**
+###  **Cuál es el Objetivo?**
 
 OBJETIVO DE NEGOCIO
 
@@ -23,7 +23,7 @@ Granularizar permisos de acuerdo a las tareas de los sellers
 
 
 
-### **# Alcance de la funcionalidad**
+### ** Alcance de la funcionalidad**
 
 Reestructuramos la arquitectura de permisos y le dimos mayor granularidad para que los colaboradores puedan realizar acciones que antes no podían, por ejemplo: adelantar y retirar dinero.
 
