@@ -23,7 +23,7 @@ Granularizar permisos de acuerdo a las tareas de los sellers
 
 
 
-**### Alcance de la funcionalidad**
+###  Alcance de la funcionalidad
 
 Reestructuramos la arquitectura de permisos y le dimos mayor granularidad para que los colaboradores puedan realizar acciones que antes no podían, por ejemplo: adelantar y retirar dinero.
 
