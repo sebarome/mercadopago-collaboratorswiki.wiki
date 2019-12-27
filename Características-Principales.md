@@ -34,6 +34,13 @@ Para Mercadolibre, conservamos la estructura de permisos, solo retiramos el perm
 Nos enfocamos en renovar el diseño de la sección.
 
 
+### Beneficios
+
+Ahora la herramienta es más segura: los colaboradores ingresan a la cuenta del seller con su propio e-mail y clave. 
+Esto implica que cada colaborador tiene su propia cuenta en Mercado Pago y Mercado Libre, y ésta se asocia exclusivamente a la cuenta madre con los permisos que el vendedor le haya otorgado.
+
+
+
 
 
 
